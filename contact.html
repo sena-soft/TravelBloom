@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — TravelBloom</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="navbar__logo">
+        <span class="navbar__logo-icon">✦</span>
+        TravelBloom
+      </a>
+      <nav class="navbar__links" aria-label="Main navigation">
+        <a href="index.html" class="navbar__link">Homepage</a>
+        <a href="about.html" class="navbar__link">About Us</a>
+        <a href="contact.html" class="navbar__link navbar__link--active">Contact Us</a>
+      </nav>
+      <button class="navbar__toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Contact Us</h1>
+        <p class="page-hero__subtitle">Have questions about a destination? Our team is here to help you plan.</p>
+      </div>
+    </section>
+
+    <section class="contact-section">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <h2>Get in Touch</h2>
+          <div class="contact-info__item">
+            <strong>Email</strong>
+            <p>hello@travelbloom.com</p>
+          </div>
+          <div class="contact-info__item">
+            <strong>Phone</strong>
+            <p>+1 (800) 555-BLOOM</p>
+          </div>
+          <div class="contact-info__item">
+            <strong>Office</strong>
+            <p>123 Explorer Lane, San Francisco, CA 94102</p>
+          </div>
+          <div class="contact-info__item">
+            <strong>Hours</strong>
+            <p>Mon – Fri: 9:00 AM – 6:00 PM PST</p>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <h2>Send a Message</h2>
+          <label for="contact-name">Full Name</label>
+          <input type="text" id="contact-name" name="name" required placeholder="Your name">
+
+          <label for="contact-email">Email</label>
+          <input type="email" id="contact-email" name="email" required placeholder="you@example.com">
+
+          <label for="contact-subject">Subject</label>
+          <input type="text" id="contact-subject" name="subject" required placeholder="How can we help?">
+
+          <label for="contact-message">Message</label>
+          <textarea id="contact-message" name="message" rows="5" required placeholder="Tell us about your dream trip..."></textarea>
+
+          <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+          <p class="form-success" id="contact-success" hidden>Thank you! We'll get back to you within 24 hours.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="navbar__logo-icon">✦</span>
+        <span>TravelBloom</span>
+      </div>
+      <p class="footer__copy">&copy; 2026 TravelBloom. All rights reserved.</p>
+      <div class="footer__social">
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a>
+        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">Facebook</a>
+        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter">Twitter</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
