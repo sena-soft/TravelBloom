@@ -5,7 +5,7 @@ const DESTINATIONS = [
     country: "Japan",
     image: "https://images.unsplash.com/photo-1493976040474-85c8e12f0c0e?w=600&h=400&fit=crop",
     description: "Ancient temples, serene gardens, and timeless tea ceremonies in Japan's cultural heart.",
-    tags: ["culture", "asia", "temple", "food", "history"],
+    tags: ["culture", "asia", "temple", "food", "history", "country"],
     price: "$1,899",
     rating: 4.9,
     featured: true
@@ -16,7 +16,7 @@ const DESTINATIONS = [
     country: "Greece",
     image: "https://images.unsplash.com/photo-1613395877344-13d4a8e0d49e?w=600&h=400&fit=crop",
     description: "Whitewashed villages perched on volcanic cliffs overlooking the sparkling Aegean Sea.",
-    tags: ["beach", "europe", "romantic", "sunset", "island"],
+    tags: ["beach", "europe", "romantic", "sunset", "island", "country"],
     price: "$2,450",
     rating: 4.8,
     featured: true
@@ -27,7 +27,7 @@ const DESTINATIONS = [
     country: "Morocco",
     image: "https://images.unsplash.com/photo-1489749798305-4fea3ae63d66?w=600&h=400&fit=crop",
     description: "Vibrant souks, aromatic spices, and stunning riads in the Red City.",
-    tags: ["culture", "africa", "food", "market", "adventure"],
+    tags: ["culture", "africa", "food", "market", "adventure", "country"],
     price: "$1,650",
     rating: 4.7,
     featured: true
